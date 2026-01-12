@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://c2xx0do5ll8rx"]
+
+[ext_resource type="Script" uid="uid://chot8ojonm8pg" path="res://systems/taskbar/taskbar.gd" id="1_oar81"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_73n6v"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+
+[node name="Taskbar" type="PanelContainer"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_73n6v")
+script = ExtResource("1_oar81")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="Separator" type="VSeparator" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="TaskList" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ClockLabel" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "Relogio"

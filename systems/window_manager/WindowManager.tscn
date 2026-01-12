@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://k16175os2vnt"]
+
+[ext_resource type="Script" uid="uid://dc5cu6ysxbpv0" path="res://systems/window_manager/window_manager.gd" id="1_uvbtn"]
+[ext_resource type="Resource" uid="uid://diqfv5ceblq5e" path="res://apps/test_app.tres" id="2_h0us4"]
+
+[node name="WindowManager" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_uvbtn")
+test_app_resource = ExtResource("2_h0us4")

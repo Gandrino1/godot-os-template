@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AppDefinition" load_steps=4 format=3 uid="uid://diqfv5ceblq5e"]
+
+[ext_resource type="Script" uid="uid://dru7h1mqsa31n" path="res://core/resources/app_definition.gd" id="1_bilp1"]
+[ext_resource type="Texture2D" uid="uid://qtdq04rfcehr" path="res://assets/icons/icon.svg" id="1_oigjq"]
+[ext_resource type="PackedScene" uid="uid://8oylmcgyx18t" path="res://apps/_base/WindowBase.tscn" id="3_g1stw"]
+
+[resource]
+script = ExtResource("1_bilp1")
+id = "Debug App"
+display_name = "Debug"
+icon = ExtResource("1_oigjq")
+window_scene = ExtResource("3_g1stw")
+metadata/_custom_type_script = "uid://dru7h1mqsa31n"

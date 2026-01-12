@@ -1,0 +1,94 @@
+[gd_scene load_steps=2 format=3 uid="uid://8oylmcgyx18t"]
+
+[ext_resource type="Script" uid="uid://bsvmwhite6p23" path="res://apps/_base/window_base.gd" id="1_vqgvl"]
+
+[node name="WindowBase" type="Panel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vqgvl")
+
+[node name="TitleBar" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 45.0
+grow_horizontal = 2
+
+[node name="Icon" type="TextureRect" parent="TitleBar"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 8.0
+offset_top = -20.0
+offset_right = 48.0
+offset_bottom = 20.0
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="TitleBar"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ButtonContainer" type="HBoxContainer" parent="TitleBar"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -20.0
+offset_right = -9.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="MinimizeButton" type="Button" parent="TitleBar/ButtonContainer"]
+layout_mode = 2
+text = "_"
+
+[node name="MaximizeButton" type="Button" parent="TitleBar/ButtonContainer"]
+layout_mode = 2
+text = "▢"
+
+[node name="CloseButton" type="Button" parent="TitleBar/ButtonContainer"]
+layout_mode = 2
+text = "X"
+
+[node name="Content" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.069000006
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 0.28799438
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResizeHandle" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -16.0
+offset_top = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_default_cursor_shape = 12
